@@ -15,3 +15,10 @@ Functional Requirements 3 - Submit Job Application
 
 Functional Requirements 4 - Review Application (Employer)
 
+<img width="1102" height="1272" alt="Review Application (Employer) Flowchart" src="https://github.com/user-attachments/assets/a94a0809-c148-4163-afda-da699d5b0c7b" />
+
+
+Functional Requirements 5 - Track Application Status
+
+<img width="822" height="1262" alt="Track Application Status" src="https://github.com/user-attachments/assets/c8436189-fcfc-4ff4-9554-ca5705420b36" />
+

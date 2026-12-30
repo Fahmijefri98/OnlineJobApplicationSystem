@@ -6,10 +6,11 @@ Session : 2026/2027 | (Sem 1) | Programme : Science Computer (SE) | Lecturer : D
 
 -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
-Team Members and Roles : | NAME                          | MATRIC NUMBER                | GitHub Username  |
-                         | Ahmad Aminul Hakim bin Zamri  | S87132                       | s87132-hakim     |
-                         | Muhammad Fahmi bin Jefri      | S86205                       | Fahmijefri98     |
-                         | Muhammad Faris bin Haswari    | S84773                       | Fariswari        |
+| Name | Matric Number | GitHub Username |
+| :--- | :---: | :--- |
+| Ahmad Aminul Hakim bin Zamri | S87132 | [@s87132-hakim](https://github.com/s87132-hakim) |
+| Muhammad Fahmi bin Jefri | S86205 | [@Fahmijefri98](https://github.com/Fahmijefri98) |
+| Muhammad Faris bin Haswari | S84773 | [@Fariswari](https://github.com/Fariswari) |
 
 -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 

@@ -1,10 +1,10 @@
-CSF3023 [K3] | Online Job Application System
+# CSF3023 [K3] — Online Job Application System
 
--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+> **Session:** 2026/2027 (Sem 1) · **Programme:** Computer Science (Software Engineering) · **Lecturer:** Dr. Muhaimin
 
-Session : 2026/2027 | (Sem 1) | Programme : Science Computer (SE) | Lecturer : Dr. Muhaimin
+---
 
--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+## Team Members & Roles
 
 | Name | Matric Number | GitHub Username |
 | :--- | :---: | :--- |
@@ -12,7 +12,13 @@ Session : 2026/2027 | (Sem 1) | Programme : Science Computer (SE) | Lecturer : D
 | Muhammad Fahmi bin Jefri | S86205 | [@Fahmijefri98](https://github.com/Fahmijefri98) |
 | Muhammad Faris bin Haswari | S84773 | [@Fariswari](https://github.com/Fariswari) |
 
--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+---
 
-Folder Guide : /introduction (system background and purpose), /requirements (five functional requirements), /flowcharts (one per requirement), 
-/pseudocode (one per requirement), /report (final PDF report) 
+## Repository Structure
+
+```text
+├── introduction/   # System background and purpose
+├── requirements/   # Five functional requirements
+├── flowcharts/     # Flowchart diagrams (one per requirement)
+├── pseudocode/     # Pseudocode files (one per requirement)
+└── report/         # Final PDF report

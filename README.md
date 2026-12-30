@@ -4,7 +4,7 @@
 
 ---
 
-## Team Members & Roles
+## Team Members
 
 | Name | Matric Number | GitHub Username |
 | :--- | :---: | :--- |

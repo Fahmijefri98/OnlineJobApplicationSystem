@@ -10,7 +10,7 @@
 | :--- | :---: | :--- |
 | Ahmad Aminul Hakim bin Zamri | S87132 | [@s87132-hakim](https://github.com/s87132-hakim) |
 | Muhammad Fahmi bin Jefri | S86205 | [@Fahmijefri98](https://github.com/Fahmijefri98) |
-| Muhammad Faris bin Haswari | S84773 | [@Fariswari](https://github.com/Fariswari) |
+| Muhammad Faris bin Haswari | S84773 | [@Fariswari](https://github.com/Fariswari2007) |
 
 ---
 

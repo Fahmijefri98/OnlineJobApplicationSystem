@@ -1,6 +1,6 @@
 # CSF3023 [K3] — Online Job Application System
 
-> **Session:** 2026/2027 (Sem 1) · **Programme:** Computer Science (Software Engineering) · **Lecturer:** Dr. Muhaimin
+> **Session :** 2026/2027 (First Semester) · **Programme :** Computer Science (Software Engineering) · **Lecturer :** Dr. Muhaimin
 
 ---
 

@@ -8,7 +8,8 @@
 
 <br>
 
-<img width="1402" height="1172" alt="User Registration and Login Flowchart" src="https://github.com/user-attachments/assets/bff569e2-2562-46d3-8558-da31bf542add" />
+<img width="1402" height="1172" alt="Untitled Diagram-Page-1 drawio" src="https://github.com/user-attachments/assets/50e95935-8396-412d-a30e-b995db7d4376" />
+
 
 </details>
 

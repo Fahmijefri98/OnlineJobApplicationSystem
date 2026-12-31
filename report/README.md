@@ -11,8 +11,9 @@ Final documentation for **CSF3023 System Thinking & Logic (Group K3)** — *Onli
 
 ### Quick Access
 
-- [CSF3023 SYSTEM THINKING REPORT LATEST.pdf](https://github.com/user-attachments/files/37015819/CSF3023.SYSTEM.THINKING.REPORT.LATEST.pdf)
-- [CSF3023 SYSTEM THINKING REPORT.docx](https://github.com/user-attachments/files/37015829/CSF3023.SYSTEM.THINKING.REPORT.docx)
+- [CSF3023 System Thinking & Logic Report.pdf](https://github.com/user-attachments/files/37040576/CSF3023.System.Thinking.Logic.Report.pdf)
+
+- [CSF3023 System Thinking & Logic Report.docx](https://github.com/user-attachments/files/37040617/CSF3023.System.Thinking.Logic.Report.docx)
 
 ---
 

@@ -20,7 +20,8 @@
 
 <br>
 
-<img width="611" height="1022" alt="Browse and Job Searching Flowchart" src="https://github.com/user-attachments/assets/7d725a88-ac8f-44f8-8ce7-cb758dcbb9b9" />
+<img width="611" height="1022" alt="Untitled Diagram-Page-2 drawio" src="https://github.com/user-attachments/assets/c7ad5bfd-acb1-4283-9a00-c4ec4d238a9d" />
+
 
 </details>
 
